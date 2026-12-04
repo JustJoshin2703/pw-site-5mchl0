@@ -1,0 +1,76 @@
+{
+  "mode": "intraday",
+  "asOf": "2026-12-04",
+  "generated": "2026-12-04 14:30 AEDT",
+  "priceTime": "2026-12-04T14:10+11:00",
+  "alerts": [
+    {
+      "code": "IEM",
+      "theme": "Emerging Markets",
+      "score": 73,
+      "verdict": "Strong buy zone",
+      "price": 91.42,
+      "headline": "Meaningfully cheaper than recent levels - a historically attractive spot for long-term buying."
+    },
+    {
+      "code": "NDQ",
+      "theme": "Tech Savvy",
+      "score": 59,
+      "verdict": "Good entry",
+      "price": 59.81,
+      "headline": "Trading below recent highs - a reasonable point to add for long-term holders."
+    }
+  ],
+  "signals": {
+    "IOZ": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 36
+    },
+    "ETHI": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 40
+    },
+    "NDQ": {
+      "tone": "good",
+      "verdict": "Good entry",
+      "score": 59
+    },
+    "SYI": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 22
+    },
+    "IOO": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "IEM": {
+      "tone": "strong",
+      "verdict": "Strong buy zone",
+      "score": 73
+    },
+    "IXJ": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 34
+    },
+    "DHHF": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 36
+    },
+    "GRNV": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 36
+    },
+    "CRED": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    }
+  }
+}
