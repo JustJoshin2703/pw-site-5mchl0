@@ -1,0 +1,58 @@
+{
+  "mode": "close",
+  "asOf": "2026-12-18",
+  "generated": "2026-12-18 17:31 AEDT",
+  "alerts": [],
+  "signals": {
+    "IOZ": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 57
+    },
+    "ETHI": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 40
+    },
+    "NDQ": {
+      "tone": "good",
+      "verdict": "Good entry",
+      "score": 59
+    },
+    "SYI": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "IOO": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "IEM": {
+      "tone": "strong",
+      "verdict": "Strong buy zone",
+      "score": 73
+    },
+    "IXJ": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "DHHF": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "GRNV": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "CRED": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    }
+  }
+}
