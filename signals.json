@@ -1,0 +1,68 @@
+{
+  "mode": "intraday",
+  "asOf": "2026-12-24",
+  "generated": "2026-12-24 14:30 AEDT",
+  "priceTime": "2026-12-24T14:10+11:00",
+  "alerts": [
+    {
+      "code": "IEM",
+      "theme": "Emerging Markets",
+      "score": 73,
+      "verdict": "Strong buy zone",
+      "price": 89.48,
+      "headline": "Meaningfully cheaper than recent levels - a historically attractive spot for long-term buying."
+    }
+  ],
+  "signals": {
+    "IOZ": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "ETHI": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 36
+    },
+    "NDQ": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 40
+    },
+    "SYI": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "IOO": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "IEM": {
+      "tone": "strong",
+      "verdict": "Strong buy zone",
+      "score": 73
+    },
+    "IXJ": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    },
+    "DHHF": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 40
+    },
+    "GRNV": {
+      "tone": "wait",
+      "verdict": "Wait",
+      "score": 36
+    },
+    "CRED": {
+      "tone": "neutral",
+      "verdict": "Neutral",
+      "score": 50
+    }
+  }
+}
